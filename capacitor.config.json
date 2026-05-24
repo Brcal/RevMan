@@ -1,0 +1,15 @@
+{
+  "appId": "cz.revize.fotomanazr",
+  "appName": "Revizní Fotomanažer",
+  "webDir": ".",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "Filesystem": {
+      "iosScheme": "ionic"
+    }
+  }
+}

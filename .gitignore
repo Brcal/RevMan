@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Capacitor – generovaný Android projekt
+android/
+
+# Capacitor – generovaný iOS projekt (pokud by se přidal)
+ios/
+
+# Build výstupy
+dist/
+build/
+
+# Editor
+.DS_Store
+.vscode/
+*.swp
+*~
+
+# Logy
+*.log
